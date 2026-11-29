@@ -7,3 +7,4 @@ venv/
 *.egg-info/
 .ipynb_checkpoints/
 *.csv.bak
+regime_output.csv
